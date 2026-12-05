@@ -1,425 +1,150 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TRACEPOINT — Spatial Telemetry & Precision Tracking</title>
-  <link rel="stylesheet" href="css/style.css" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>TracePoint Calibration | Traceable calibration in Saudi Arabia</title>
+    <meta name="description"
+        content="Traceable calibration for electrical, mass, dimension, force, pressure, temperature and analytical instruments. In our laboratory or at your site.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-
-  <!-- Header -->
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="index.html" class="brand-link">
-        <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-          <circle cx="12" cy="12" r="9" opacity="0.35"/>
-          <path d="M12 3v4M12 17v4M3 12h4M17 12h4"/>
-          <circle cx="12" cy="12" r="2.5" fill="currentColor"/>
-        </svg>
-        <span class="brand-wordmark">TRACEPOINT</span>
-      </a>
-
-      <nav class="nav-desktop" aria-label="Primary">
-        <a href="index.html" class="nav-link active" data-i18n="navHome">Home</a>
-        <a href="solutions.html" class="nav-link" data-i18n="navSolutions">Solutions</a>
-        <a href="operations.html" class="nav-link" data-i18n="navOperations">Operations</a>
-        <a href="about.html" class="nav-link" data-i18n="navAbout">About</a>
-        <a href="contact.html" class="nav-link" data-i18n="navContact">Contact</a>
-      </nav>
-
-      <div class="header-actions">
-        <button type="button" class="lang-toggle" data-lang-toggle data-i18n="langBtn">العربية · AR</button>
-        <a href="contact.html" class="btn-primary header-cta-desktop" data-i18n="navCta">Deploy Node</a>
-        <button type="button" class="menu-btn" data-menu-btn data-i18n="menuOpen">Menu</button>
-      </div>
-    </div>
-  </header>
-
-  <!-- Mobile Drawer -->
-  <div class="mobile-drawer">
-    <a href="index.html"><span>01</span> <em style="font-style:normal" data-i18n="navHome">Home</em></a>
-    <a href="solutions.html"><span>02</span> <em style="font-style:normal" data-i18n="navSolutions">Solutions</em></a>
-    <a href="operations.html"><span>03</span> <em style="font-style:normal" data-i18n="navOperations">Operations</em></a>
-    <a href="about.html"><span>04</span> <em style="font-style:normal" data-i18n="navAbout">About</em></a>
-    <a href="contact.html"><span>05</span> <em style="font-style:normal" data-i18n="navContact">Contact</em></a>
-  </div>
-
-  <main>
-    <!-- 1. HERO STAGE WITH REAL ORBITAL EARTH VIDEO + SCROLL VEIL -->
-    <section class="hero-stage" aria-label="Tracepoint Hero">
-      <div class="hero-sticky">
-        <video class="hero-video" autoplay muted loop playsinline poster="[https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1920&q=80](https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1920&q=80)">
-          <source src="[https://assets.mixkit.co/videos/preview/mixkit-stars-in-space-1610-large.mp4](https://assets.mixkit.co/videos/preview/mixkit-stars-in-space-1610-large.mp4)" type="video/mp4" />
+    <div id="hdr"></div>
+    <section class="hero"><video autoplay muted loop playsinline preload="metadata"
+            poster="https://images.pexels.com/photos/3735709/pexels-photo-3735709.jpeg?auto=compress&cs=tinysrgb&w=1600">
+            <source src="https://assets.mixkit.co/videos/4765/4765-720.mp4" type="video/mp4">
+            <source src="https://assets.mixkit.co/videos/4765/4765-360.mp4" type="video/mp4">
         </video>
-        <div class="hero-gradient"></div>
-
-        <div class="hero-center">
-          <h1 class="hero-title" data-i18n="heroTitle">TRACEPOINT</h1>
-          <p class="hero-sub" data-i18n="heroKicker">Orbital & Terrestrial Spatial Telemetry</p>
-          <div class="hero-cta-row">
-            <a href="contact.html" class="btn-primary" data-i18n="heroCtaPrimary">Initialize Deployment</a>
-            <a href="solutions.html" class="btn-outline" data-i18n="heroCtaSecondary">Explore Architecture</a>
-          </div>
+        <div class="deco" aria-hidden="true"><i class="rc a"></i><i class="rc b"></i><i class="rc c"></i><i
+                class="scan"></i><i class="vl v1"></i><i class="vl v2"></i><i class="hl"></i></div>
+        <div class="wrap hc">
+            <h1 data-t="h1"></h1>
+            <p data-t="hp"></p>
+            <div class="cta"><a class="btn" href="contact.html" data-t="quote"></a><a class="btn out" href="scopes.html"
+                    data-t="seeScopes"></a></div>
         </div>
-
-        <!-- Cosmic Interference Veil (Clears on Scroll) -->
-        <div class="dust-veil" aria-hidden="true">
-          <div>
-            <p class="eyebrow" data-i18n="heroKicker">Orbital & Terrestrial Spatial Telemetry</p>
-            <p style="margin-top:0.85rem;font-family:var(--font-display);font-size:0.85rem;letter-spacing:0.35em;color:#fff;text-transform:uppercase" data-i18n="heroDustPrompt">
-              Scroll to clear signal interference
-            </p>
-          </div>
-        </div>
-        <canvas class="dust-canvas" aria-hidden="true"></canvas>
-
-        <!-- HUD Brackets & Live Telemetry -->
-        <div class="hud-overlay" aria-hidden="true">
-          <div class="hud-brackets brackets"></div>
-          <div class="hud-tl">
-            <p data-hud-clock>T+ 00:00:00</p>
-            <p style="opacity:0.55" data-i18n="hudClockLabel">Telemetry Clock</p>
-          </div>
-          <div class="hud-tr">
-            <p><span data-i18n="hudElevLabel">Lock Precision</span> <span class="hud-accent" data-hud-elev>98.40%</span></p>
-            <p style="opacity:0.55">GNSS + LEO + RF</p>
-          </div>
-          <div class="hud-bl" data-i18n="hudSite">RELAY GRID · 25.20°N 55.27°E // 0.67°N 23.47°E</div>
-          <div class="hud-br" data-i18n="hudScroll">Scroll ↓</div>
-        </div>
-      </div>
     </section>
-
-    <!-- 2. HORIZONTAL SCROLL-LINKED OPERATIONS REEL -->
-    <section class="reel-section" aria-labelledby="reel-heading">
-      <div class="reel-sticky">
-        <div class="reel-intro">
-          <p class="eyebrow" data-i18n="reelEyebrow">Operations Log</p>
-          <h2 id="reel-heading" class="display-title" style="margin-top:0.9rem" data-i18n="reelHeading">
-            Sub-millimeter truth across every terrain.
-          </h2>
-          <p class="lead-text" style="margin-top:1.1rem;font-size:1rem" data-i18n="reelBody">
-            From orbital downlink relays to autonomous maritime fleets and critical infrastructure, Tracepoint captures every coordinate in real time.
-          </p>
-          <div class="reel-meter" aria-hidden="true">
-            <span><strong style="color:#fff" data-reel-count>01</strong> / 04</span>
-            <span class="reel-bar-bg"><span class="reel-bar-fill"></span></span>
-          </div>
+    <div class="trust">
+        <div class="wrap">
+            <div><b>7</b><span data-t="s1"></span></div>
+            <div><b>Lab · Site</b><span data-t="s2"></span></div>
+            <div><b>✓</b><span data-t="s3"></span></div>
         </div>
-
-        <div class="reel-track">
-          <article class="reel-card">
-            <div class="reel-media">
-              <img src="[https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=900&q=80](https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=900&q=80)" alt="Orbital Satellite Relay" loading="lazy" />
-              <span class="reel-tag" data-i18n="reel1Tag">T−00 · UPLINK</span>
-            </div>
-            <div class="reel-caption">
-              <span class="reel-num">01</span>
-              <div>
-                <h3 data-i18n="reel1Title">Orbital Handshake</h3>
-                <p data-i18n="reel1Body">Low-Earth constellation syncs telemetry packets with zero packet loss across polar passes.</p>
-              </div>
-            </div>
-          </article>
-
-          <article class="reel-card">
-            <div class="reel-media">
-              <img src="[https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80](https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80)" alt="Maritime Fleet Tracking" loading="lazy" />
-              <span class="reel-tag" data-i18n="reel2Tag">NODE 02 · MARITIME</span>
-            </div>
-            <div class="reel-caption">
-              <span class="reel-num">02</span>
-              <div>
-                <h3 data-i18n="reel2Title">Deep-Water Corridor</h3>
-                <p data-i18n="reel2Body">Autonomous vessel routing and cryptographic hull-integrity beacons across open ocean.</p>
-              </div>
-            </div>
-          </article>
-
-          <article class="reel-card">
-            <div class="reel-media">
-              <img src="[https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=80](https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=80)" alt="Command Center Digital Twin" loading="lazy" />
-              <span class="reel-tag" data-i18n="reel3Tag">NODE 03 · GRID</span>
-            </div>
-            <div class="reel-caption">
-              <span class="reel-num">03</span>
-              <div>
-                <h3 data-i18n="reel3Title">Command Vault</h3>
-                <p data-i18n="reel3Body">Air-gapped situational rooms rendering live geospatial digital twins at 120 Hz.</p>
-              </div>
-            </div>
-          </article>
-
-          <article class="reel-card">
-            <div class="reel-media">
-              <img src="[https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=900&q=80](https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=900&q=80)" alt="Desert Edge Sensor Array" loading="lazy" />
-              <span class="reel-tag" data-i18n="reel4Tag">NODE 04 · EDGE</span>
-            </div>
-            <div class="reel-caption">
-              <span class="reel-num">04</span>
-              <div>
-                <h3 data-i18n="reel4Title">Field Perimeter</h3>
-                <p data-i18n="reel4Body">Ruggedized LiDAR and RF triangulation nodes deployed in extreme desert environments.</p>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. SCROLL-DRAWN 4-LEG SIGNAL TRAJECTORY -->
-    <section class="trajectory-section section-border" aria-labelledby="traj-heading">
-      <div class="trajectory-sticky">
-        <div class="trajectory-head">
-          <div>
-            <p class="eyebrow" data-i18n="trajEyebrow">Signal Trajectory</p>
-            <h2 id="traj-heading" class="display-title" style="margin-top:0.75rem;max-width:22ch" data-i18n="trajHeading">
-              384,400 km relay span, drawn as you scroll.
-            </h2>
-          </div>
-          <p style="font-family:var(--font-mono);font-size:var(--text-label);color:var(--dust);text-transform:uppercase">
-            <span data-i18n="trajDistLabel">Telemetry Span</span>:
-            <strong style="color:#fff" data-traj-km>0</strong> KM
-          </p>
-        </div>
-
-        <div class="trajectory-svg-wrap">
-          <svg class="trajectory-svg" viewBox="0 0 1200 540" role="img" aria-label="Signal relay path drawn in four legs">
-            <defs>
-              <radialGradient id="nodeGlow">
-                <stop offset="0%" stop-color="#6fb6ff" stop-opacity="0.45"/>
-                <stop offset="100%" stop-color="#6fb6ff" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <!-- Star / Grid Points -->
-            <g fill="#fff" opacity="0.25">
-              <circle cx="140" cy="90" r="1.3"/><circle cx="380" cy="60" r="1"/><circle cx="620" cy="110" r="1.5"/>
-              <circle cx="840" cy="75" r="1.2"/><circle cx="1060" cy="130" r="1.4"/><circle cx="490" cy="430" r="1"/>
-              <circle cx="760" cy="460" r="1.3"/><circle cx="310" cy="390" r="1.1"/>
-            </g>
-
-            <!-- Origin Core -->
-            <circle cx="220" cy="285" r="115" fill="url(#nodeGlow)"/>
-            <circle cx="220" cy="285" r="76" fill="#0b0f18" stroke="#6fb6ff" stroke-width="1.5"/>
-            <circle cx="220" cy="285" r="46" fill="none" stroke="rgba(255,255,255,0.18)" stroke-dasharray="4 6"/>
-
-            <!-- Target Relay -->
-            <circle cx="980" cy="265" r="48" fill="#111726" stroke="#f2e6c9" stroke-width="1.5"/>
-            <circle cx="980" cy="265" r="16" fill="#6fb6ff" opacity="0.35"/>
-
-            <!-- Ghost Paths -->
-            <g fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1.5" stroke-dasharray="4 6">
-              <path d="M220 175 a110 110 0 1 1 -0.1 0"/>
-              <path d="M315 230 C 520 60, 780 80, 935 225"/>
-              <path d="M935 225 a62 62 0 1 1 -0.1 0.2"/>
-              <path d="M980 203 Q 1030 220 1015 265"/>
-            </g>
-
-            <!-- Scroll-Inked Legs -->
-            <path data-traj-leg d="M220 175 a110 110 0 1 1 -0.1 0" pathLength="1" fill="none" stroke="#f2e6c9" stroke-width="2.2" stroke-dasharray="1 1" stroke-dashoffset="1"/>
-            <path data-traj-leg d="M315 230 C 520 60, 780 80, 935 225" pathLength="1" fill="none" stroke="#6fb6ff" stroke-width="2.4" stroke-dasharray="1 1" stroke-dashoffset="1"/>
-            <path data-traj-leg d="M935 225 a62 62 0 1 1 -0.1 0.2" pathLength="1" fill="none" stroke="#f2e6c9" stroke-width="2.2" stroke-dasharray="1 1" stroke-dashoffset="1"/>
-            <path data-traj-leg d="M980 203 Q 1030 220 1015 265" pathLength="1" fill="none" stroke="#6fb6ff" stroke-width="2.4" stroke-dasharray="1 1" stroke-dashoffset="1"/>
-
-            <!-- Moving Signal Packet -->
-            <g id="traj-capsule" transform="translate(220 175)">
-              <circle r="12" fill="#6fb6ff" opacity="0.3"/>
-              <circle r="5" fill="#fff"/>
-            </g>
-
-            <g font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2" fill="#8b909b" text-anchor="middle">
-              <text x="220" y="425" data-i18n="trajOrigin">TERRESTRIAL CORE</text>
-              <text x="980" y="375" data-i18n="trajTarget">ORBITAL RELAY</text>
-            </g>
-          </svg>
-        </div>
-
-        <div class="trajectory-foot">
-          <p class="eyebrow" data-leg-day>Stage 01 · Leg 1/4</p>
-          <div>
-            <h3 style="font-family:var(--font-display);font-size:1.15rem;color:#fff" data-leg-title>Local Mesh Verification</h3>
-            <p style="margin-top:0.35rem;color:var(--dust);max-width:46rem" data-leg-body>
-              Edge sensors authenticate cryptographic signatures and establish baseline clock sync.
-            </p>
-          </div>
-          <div class="leg-dots" aria-hidden="true">
-            <span class="leg-dot active"></span>
-            <span class="leg-dot"></span>
-            <span class="leg-dot"></span>
-            <span class="leg-dot"></span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. DEPLOYMENT CLASSES (SELENE Orbit Rings Cards) -->
-    <section class="section section-border" aria-labelledby="tiers-heading">
-      <div class="section-header" data-reveal>
-        <div>
-          <p class="eyebrow" data-i18n="tiersEyebrow">Deployment Classes</p>
-          <h2 id="tiers-heading" class="display-title" style="margin-top:0.75rem" data-i18n="tiersHeading">Three ways to lock your grid.</h2>
-        </div>
-        <p class="eyebrow" style="color:var(--dust)" data-i18n="tiersNote">Enterprise SLA · 99.999% Uptime</p>
-      </div>
-
-      <div class="grid-3">
-        <!-- Tier 1 -->
-        <article class="card" data-reveal>
-          <svg class="orbit-deco" viewBox="0 0 200 200" aria-hidden="true">
-            <ellipse cx="100" cy="100" rx="52" ry="22" fill="none" stroke="currentColor" transform="rotate(-20 100 100)"/>
-            <circle cx="100" cy="100" r="8" fill="currentColor"/>
-          </svg>
-          <h3 style="font-family:var(--font-display);font-size:1.2rem;color:#fff;text-transform:uppercase" data-i18n="tier1Name">Sentinel</h3>
-          <p style="margin-top:1.25rem;display:flex;align-items:baseline;gap:0.5rem">
-            <span style="font-family:var(--font-display);font-size:2.8rem;color:#fff;line-height:1">500</span>
-            <span class="eyebrow" style="color:var(--dust)" data-i18n="tier1Unit">nodes</span>
-          </p>
-          <ul class="feature-list">
-            <li data-i18n="tier1L1">Up to 500 active edge beacons</li>
-            <li data-i18n="tier1L2">10 Hz real-time telemetry stream</li>
-            <li data-i18n="tier1L3">REST & WebSocket API ingestion</li>
-          </ul>
-          <a href="contact.html?tier=Sentinel" class="btn-outline" style="margin-top:2rem;width:100%" data-i18n="tier1Cta">Select Sentinel</a>
-        </article>
-
-        <!-- Tier 2 (Featured) -->
-        <article class="card featured" data-reveal>
-          <svg class="orbit-deco" viewBox="0 0 200 200" aria-hidden="true">
-            <ellipse cx="100" cy="100" rx="45" ry="20" fill="none" stroke="currentColor" transform="rotate(-20 100 100)"/>
-            <ellipse cx="100" cy="100" rx="68" ry="30" fill="none" stroke="currentColor" transform="rotate(-6 100 100)"/>
-            <circle cx="100" cy="100" r="9" fill="currentColor"/>
-          </svg>
-          <span class="badge" data-i18n="tier2Badge">Most Deployed</span>
-          <h3 style="font-family:var(--font-display);font-size:1.2rem;color:#fff;text-transform:uppercase" data-i18n="tier2Name">Meridian</h3>
-          <p style="margin-top:1.25rem;display:flex;align-items:baseline;gap:0.5rem">
-            <span style="font-family:var(--font-display);font-size:2.8rem;color:#fff;line-height:1">5K</span>
-            <span class="eyebrow" style="color:var(--dust)" data-i18n="tier2Unit">nodes</span>
-          </p>
-          <ul class="feature-list">
-            <li data-i18n="tier2L1">Up to 5,000 multi-region beacons</li>
-            <li data-i18n="tier2L2">120 Hz spatial digital twin engine</li>
-            <li data-i18n="tier2L3">Satellite failover & zero-trust auth</li>
-          </ul>
-          <a href="contact.html?tier=Meridian" class="btn-primary" style="margin-top:2rem;width:100%" data-i18n="tier2Cta">Select Meridian</a>
-        </article>
-
-        <!-- Tier 3 -->
-        <article class="card" data-reveal>
-          <svg class="orbit-deco" viewBox="0 0 200 200" aria-hidden="true">
-            <ellipse cx="100" cy="100" rx="40" ry="18" fill="none" stroke="currentColor" transform="rotate(-20 100 100)"/>
-            <ellipse cx="100" cy="100" rx="60" ry="26" fill="none" stroke="currentColor" transform="rotate(-5 100 100)"/>
-            <ellipse cx="100" cy="100" rx="80" ry="35" fill="none" stroke="currentColor" transform="rotate(10 100 100)"/>
-            <circle cx="100" cy="100" r="9" fill="currentColor"/>
-          </svg>
-          <h3 style="font-family:var(--font-display);font-size:1.2rem;color:#fff;text-transform:uppercase" data-i18n="tier3Name">Sovereign</h3>
-          <p style="margin-top:1.25rem;display:flex;align-items:baseline;gap:0.5rem">
-            <span style="font-family:var(--font-display);font-size:2.8rem;color:#fff;line-height:1">∞</span>
-            <span class="eyebrow" style="color:var(--dust)" data-i18n="tier3Unit">unlimited</span>
-          </p>
-          <ul class="feature-list">
-            <li data-i18n="tier3L1">Dedicated air-gapped sovereign cluster</li>
-            <li data-i18n="tier3L2">Custom RF / LiDAR hardware fusion</li>
-            <li data-i18n="tier3L3">24/7 embedded field engineering</li>
-          </ul>
-          <a href="contact.html?tier=Sovereign" class="btn-outline" style="margin-top:2rem;width:100%" data-i18n="tier3Cta">Select Sovereign</a>
-        </article>
-      </div>
-    </section>
-
-    <!-- 5. MANIFEST & COUNTDOWN -->
-    <section class="section section-border" aria-labelledby="res-heading">
-      <div class="grid-2">
-        <div data-reveal>
-          <p class="eyebrow" data-i18n="resEyebrow">Provisioning</p>
-          <h2 id="res-heading" class="display-title" style="margin-top:0.75rem" data-i18n="resHeading">
-            Put your grid on the manifest.
-          </h2>
-          <p class="lead-text" style="margin-top:1rem;max-width:30rem" data-i18n="resBody">
-            Request an architecture sandbox or live telemetry briefing. Our systems engineers respond within 4 hours.
-          </p>
-
-          <div style="margin-top:2.5rem">
-            <p class="eyebrow" style="color:var(--dust)" data-i18n="resWindowLabel">Next Constellation Window</p>
-            <div class="countdown-row" data-countdown>
-              <div class="countdown-box brackets"><span class="countdown-val" data-cd-d>18</span><span class="countdown-lbl" data-i18n="cdDays">Days</span></div>
-              <div class="countdown-box brackets"><span class="countdown-val" data-cd-h>14</span><span class="countdown-lbl" data-i18n="cdHrs">Hrs</span></div>
-              <div class="countdown-box brackets"><span class="countdown-val" data-cd-m>00</span><span class="countdown-lbl" data-i18n="cdMin">Min</span></div>
-              <div class="countdown-box brackets"><span class="countdown-val" data-cd-s>00</span><span class="countdown-lbl" data-i18n="cdSec">Sec</span></div>
-            </div>
-          </div>
-        </div>
-
-        <form class="form-stack" data-manifest-form data-reveal>
-          <div>
-            <label class="field-label" data-i18n="formName">Full Name</label>
-            <input class="field-input" name="name" required data-i18n-ph="formNamePh" placeholder="Asha Antony / Commander" />
-          </div>
-          <div>
-            <label class="field-label" data-i18n="formEmail">Work Email</label>
-            <input class="field-input" type="email" name="email" required data-i18n-ph="formEmailPh" placeholder="name@enterprise.io" />
-          </div>
-          <div>
-            <label class="field-label" data-i18n="formTier">Deployment Class</label>
-            <select class="field-input" name="tier">
-              <option value="Sentinel">Sentinel — 500 Nodes</option>
-              <option value="Meridian" selected>Meridian — 5,000 Nodes</option>
-              <option value="Sovereign">Sovereign — Unlimited Cluster</option>
-            </select>
-          </div>
-          <button type="submit" class="btn-primary" style="width:100%;padding:1rem" data-i18n="formSubmit">
-            Transmit Manifest Request
-          </button>
-          <p data-form-status style="font-size:0.85rem;color:var(--earth);min-height:1.25rem"></p>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="footer-grid">
-      <div>
-        <a href="index.html" class="brand-link">
-          <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-            <circle cx="12" cy="12" r="9" opacity="0.35"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/>
-          </svg>
-          <span class="brand-wordmark">TRACEPOINT</span>
-        </a>
-        <p style="margin-top:1rem;font-size:0.9rem;color:var(--dust);max-width:22rem" data-i18n="footerDesc">
-          Spatial telemetry, cryptographic tracking, and real-time operational digital twins.
-        </p>
-      </div>
-      <div class="footer-col">
-        <h4 data-i18n="footerCol1">Platform</h4>
-        <ul>
-          <li><a href="solutions.html" data-i18n="navSolutions">Solutions</a></li>
-          <li><a href="operations.html" data-i18n="navOperations">Operations</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4 data-i18n="footerCol2">Company</h4>
-        <ul>
-          <li><a href="about.html" data-i18n="navAbout">About</a></li>
-          <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4 data-i18n="footerCol3">Telemetry</h4>
-        <ul>
-          <li>ops@tracepoint.io</li>
-          <li>99.999% SLA · ISO-27001</li>
-        </ul>
-      </div>
     </div>
-    <div class="footer-bottom">
-      <span data-i18n="footerRights">© 2026 TRACEPOINT SYSTEMS. ALL COORDINATES VERIFIED.</span>
-      <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" data-i18n="footerTop">Back to top ↑</a>
+    <div class="marq" aria-hidden="true">
+        <div id="marq"></div>
     </div>
-  </footer>
-
-  <script src="js/i18n.js"></script>
-  <script src="js/app.js"></script>
+    <section>
+        <div class="wrap">
+            <div class="sh">
+                <h2 data-t="tiles"></h2>
+                <p data-t="scP"></p>
+            </div>
+            <div class="tiles" id="tiles"></div>
+        </div>
+    </section>
+    <section class="soft">
+        <div class="wrap">
+            <div class="sh">
+                <h2 data-t="prH"></h2>
+                <p data-t="prP"></p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <h3 data-t="p1"></h3>
+                    <p data-t="p1b"></p>
+                </div>
+                <div class="step">
+                    <h3 data-t="p2"></h3>
+                    <p data-t="p2b"></p>
+                </div>
+                <div class="step">
+                    <h3 data-t="p3"></h3>
+                    <p data-t="p3b"></p>
+                </div>
+                <div class="step">
+                    <h3 data-t="p4"></h3>
+                    <p data-t="p4b"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="labm">
+        <div class="wrap">
+            <div class="sh">
+                <h2 data-t="lab"></h2>
+                <p data-t="reelP"></p>
+            </div>
+            <div class="vgrid">
+                <figure class="vc"><video autoplay muted loop playsinline preload="metadata">
+                        <source src="https://assets.mixkit.co/videos/4767/4767-720.mp4" type="video/mp4">
+                        <source src="https://assets.mixkit.co/videos/4767/4767-360.mp4" type="video/mp4">
+                    </video>
+                    <figcaption data-t="lc1"></figcaption>
+                </figure>
+                <figure class="vc"><video autoplay muted loop playsinline preload="metadata">
+                        <source src="https://assets.mixkit.co/videos/4733/4733-720.mp4" type="video/mp4">
+                        <source src="https://assets.mixkit.co/videos/4733/4733-360.mp4" type="video/mp4">
+                    </video>
+                    <figcaption data-t="lc2"></figcaption>
+                </figure>
+                <figure class="vc"><video autoplay muted loop playsinline preload="metadata">
+                        <source src="https://assets.mixkit.co/videos/4719/4719-720.mp4" type="video/mp4">
+                        <source src="https://assets.mixkit.co/videos/4719/4719-360.mp4" type="video/mp4">
+                    </video>
+                    <figcaption data-t="lc3"></figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="wrap split">
+            <div><video autoplay muted loop playsinline preload="metadata"
+                    poster="https://images.unsplash.com/photo-1563062067-6d3e3add387d?fm=jpg&q=70&w=1200&auto=format&fit=crop">
+                    <source src="https://assets.mixkit.co/videos/47783/47783-720.mp4" type="video/mp4">
+                    <source src="https://assets.mixkit.co/videos/47783/47783-360.mp4" type="video/mp4">
+                </video><small data-t="reelP"></small></div>
+            <div>
+                <h2 data-t="wH"></h2>
+                <p style="margin-top:12px;color:var(--mu)" data-t="wP"></p>
+                <div class="why">
+                    <div><i>✓</i><b data-t="w1"></b><span data-t="w1b"></span></div>
+                    <div><i>✓</i><b data-t="w2"></b><span data-t="w2b"></span></div>
+                    <div><i>✓</i><b data-t="w3"></b><span data-t="w3b"></span></div>
+                    <div><i>✓</i><b data-t="w4"></b><span data-t="w4b"></span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="banner"><video autoplay muted loop playsinline preload="metadata">
+            <source src="https://assets.mixkit.co/videos/46749/46749-720.mp4" type="video/mp4">
+            <source src="https://assets.mixkit.co/videos/46749/46749-360.mp4" type="video/mp4">
+        </video>
+        <div class="bshade"></div><i class="rc a"></i><i class="rc b"></i><i class="rc c"></i><i class="rc d"></i>
+        <div class="wrap bn">
+            <div>
+                <h2 data-t="bnH"></h2>
+                <p data-t="bnP"></p>
+                <div class="cta"><a class="btn" href="contact.html" data-t="quote"></a><a class="btn out"
+                        href="scopes.html" data-t="seeScopes"></a></div>
+            </div>
+            <div class="bstats">
+                <div class="bs"><b data-count="7">0</b><span data-t="s1"></span></div>
+                <div class="bs"><b data-count="4">0</b><span data-t="bs2"></span></div>
+                <div class="bs"><b data-count="2">0</b><span data-t="bs3"></span></div>
+                <div class="bs"><b data-count="1">0</b><span data-t="bs4"></span></div>
+            </div>
+        </div>
+        <div class="rl" aria-hidden="true"></div>
+    </section>
+    <div id="ftr"></div>
+    <script src="js/main.js"></script>
 </body>
+
 </html>
