@@ -1,12 +1,12 @@
 :root {
-    --ink: #0e1b1f;
-    --teal: #0b6e6e;
-    --deep: #07393b;
-    --mint: #e3f2ee;
-    --or: #ff6a1a;
-    --mu: #52646a;
-    --ln: #dbe5e4;
-    --bg: #f6f9f9
+    --ink: #16171a;
+    --teal: #3a3b41;
+    --deep: #1b1c20;
+    --mint: #f0f0f2;
+    --or: #d03a33;
+    --mu: #5a5c66;
+    --ln: #e2e2e6;
+    --bg: #f5f5f6
 }
 
 * {
